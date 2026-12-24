@@ -1,0 +1,1576 @@
+{
+ "restaurant": {
+  "name": "Alfredo's Pizza King",
+  "address": "2316 Atlantic Ave, Atlantic City, NJ 08401",
+  "phone": "(609) 340-8000",
+  "second_phone": "(609) 340-8007 (listed on store sign and on the github.io site; not given by Jason)",
+  "fax": "(609) 340-8011 (store sign)",
+  "google_maps": "https://maps.app.goo.gl/QxZvoNV6eRn3wzh7A?g_st=ic",
+  "website_on_google": "https://zaryab7866.github.io/pizzakingg/",
+  "facebook": "https://www.facebook.com/a.c.pizzaking/ (linked from Restaurantji)",
+  "google_rating": 3.9,
+  "google_review_count": 583,
+  "category": "Pizza restaurant",
+  "store_hours": {
+   "Sunday": "10 AM-3 AM",
+   "Monday": "10 AM-3 AM",
+   "Tuesday": "10 AM-3 AM",
+   "Wednesday": "10 AM-3 AM",
+   "Thursday": "10 AM-3 AM",
+   "Friday": "10 AM-5 AM",
+   "Saturday": "10 AM-5 AM",
+   "note": "Google flags Christmas Eve/Christmas as possibly affecting hours"
+  },
+  "delivery_hours": {
+   "Sun-Thu": "11 AM-2:30 AM",
+   "Fri-Sat": "11 AM-4:30 AM"
+  },
+  "takeout_hours": {
+   "Wed-Sat": "10 AM-4:30 AM",
+   "Sun-Tue": "10 AM-2:30 AM"
+  },
+  "service_options": [
+   "Dine-in (per Google reviews' meal tags and interior photos)",
+   "Takeout",
+   "Delivery (github.io site: 'Available, charge applies')"
+  ],
+  "accessibility": [
+   "Wheelchair accessible entrance",
+   "Wheelchair accessible parking lot"
+  ]
+ },
+ "menu_source": {
+  "primary": "https://zaryab7866.github.io/pizzakingg/ (the website linked from the Google Maps listing; bilingual EN/ES menu embedded in page JS; page Last-Modified Fri 28 Aug 2026 00:21 ET)",
+  "cross_check": "Printed in-store menu photographed on Google Maps (raw-photos/gmaps_15-17.jpg; one photo dated Apr 27 2024). Same categories and items, but LOWER prices, so it is older."
+ },
+ "currency": "USD",
+ "deals": [
+  {
+   "name": "1 Large Pizza & 10 Wings",
+   "name_es": "1 Pizza Grande y 10 Alitas",
+   "price": "28.00"
+  },
+  {
+   "name": "2 Medium Pizzas",
+   "name_es": "2 Pizzas Medianas",
+   "price": "28.00"
+  },
+  {
+   "name": "2 Large Pizzas",
+   "name_es": "2 Pizzas Grandes",
+   "price": "32.00"
+  },
+  {
+   "name": "3 Large Pizzas",
+   "name_es": "3 Pizzas Grandes",
+   "price": "48.00"
+  },
+  {
+   "name": "2 Large Pizzas, 10 Wings & 2L Soda",
+   "name_es": "2 Pizzas Grandes, 10 Alitas y Refresco 2L",
+   "price": "49.00"
+  },
+  {
+   "name": "2 Large Pizzas, 20 Wings & 2L Soda",
+   "name_es": "2 Pizzas Grandes, 20 Alitas y Refresco 2L",
+   "price": "60.00"
+  },
+  {
+   "name": "XL Pizza, 20 Wings",
+   "name_es": "Pizza XL, 20 Alitas",
+   "price": "42.00"
+  },
+  {
+   "name": "Large Pizza, 12 Wings & 2L Soda",
+   "name_es": "Pizza Grande, 12 Alitas y Refresco 2L",
+   "price": "35.00"
+  },
+  {
+   "name": "1 Cheeseburger & 6 Wings",
+   "name_es": "1 Hamburguesa con Queso y 6 Alitas",
+   "price": "14.00"
+  },
+  {
+   "name": "1/2 Cheesesteak, 6 Wings & Can Soda",
+   "name_es": "1/2 Cheesesteak, 6 Alitas y Refresco en Lata",
+   "price": "19.00"
+  }
+ ],
+ "specials": [
+  {
+   "name": "2 Medium Pizzas",
+   "name_es": "2 Pizzas Medianas",
+   "price": "28.00"
+  },
+  {
+   "name": "2 Large Pizzas",
+   "name_es": "2 Pizzas Grandes",
+   "price": "32.00"
+  },
+  {
+   "name": "1 Large Pizza & 10 Wings",
+   "name_es": "1 Pizza Grande y 10 Alitas",
+   "price": "28.00"
+  },
+  {
+   "name": "2 Large Pizzas, 10 Wings & 2 Liter Soda",
+   "name_es": "2 Pizzas Grandes, 10 Alitas y Refresco 2 Litros",
+   "price": "49.00"
+  },
+  {
+   "name": "2 Large Pizzas, 20 Wings & 2 Liter Soda",
+   "name_es": "2 Pizzas Grandes, 20 Alitas y Refresco 2 Litros",
+   "price": "60.00"
+  },
+  {
+   "name": "3 Large Pizzas",
+   "name_es": "3 Pizzas Grandes",
+   "price": "48.00"
+  },
+  {
+   "name": "1 Large Pizza, Whole Cheesesteak & 2 Liter Soda",
+   "name_es": "1 Pizza Grande, Cheesesteak Entero y Refresco 2 Litros",
+   "price": "42.00"
+  },
+  {
+   "name": "XL Pizza, 20 Wings",
+   "name_es": "Pizza XL, 20 Alitas",
+   "price": "42.00"
+  },
+  {
+   "name": "2 Large Pizzas & 2 Liter Soda",
+   "name_es": "2 Pizzas Grandes y Refresco 2 Litros",
+   "price": "37.00"
+  },
+  {
+   "name": "Large Pizza, Fries & 2 Liter Soda",
+   "name_es": "Pizza Grande, Papas Fritas y Refresco 2 Litros",
+   "price": "26.00"
+  },
+  {
+   "name": "Large Pizza, 12 Wings & 2 Liter Soda",
+   "name_es": "Pizza Grande, 12 Alitas y Refresco 2 Litros",
+   "price": "35.00"
+  },
+  {
+   "name": "1 Cheeseburger & 6 Wings",
+   "name_es": "1 Hamburguesa con Queso y 6 Alitas",
+   "price": "14.00"
+  },
+  {
+   "name": "1/2 Cheesesteak, 6 Wings & Can Soda",
+   "name_es": "1/2 Cheesesteak, 6 Alitas y Refresco en Lata",
+   "price": "19.00"
+  }
+ ],
+ "categories": [
+  {
+   "id": "combos",
+   "name": "Family Meals",
+   "name_es": "Comidas Familiares",
+   "note": "Ready-to-go combos — feeds the table without ten separate orders.",
+   "note_es": "Combos listos para llevar — alimenta a toda la mesa sin diez pedidos separados.",
+   "groups": [
+    {
+     "name": "Meal Combos",
+     "name_es": "Combos de Comida",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Pork Chops w/ Rice & Beans",
+       "name_es": "Chuletas de Cerdo con Arroz y Frijoles",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "10 Wings and Fries",
+       "name_es": "10 Alitas con Papas Fritas",
+       "description": null,
+       "description_es": null,
+       "price": "17.00"
+      },
+      {
+       "name": "Lg. Pizza, 2 Liter Soda",
+       "name_es": "Pizza Grande, Refresco 2 Litros",
+       "description": null,
+       "description_es": null,
+       "price": "21.00"
+      },
+      {
+       "name": "XL Pizza, 15 Wings",
+       "name_es": "Pizza XL, 15 Alitas",
+       "description": null,
+       "description_es": null,
+       "price": "35.00"
+      },
+      {
+       "name": "3 Large Pizzas",
+       "name_es": "3 Pizzas Grandes",
+       "description": null,
+       "description_es": null,
+       "price": "48.00"
+      },
+      {
+       "name": "Fried Flounder & French Fries",
+       "name_es": "Lenguado Frito con Papas Fritas",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "25 Wings, 2 Large Pizzas",
+       "name_es": "25 Alitas, 2 Pizzas Grandes",
+       "description": null,
+       "description_es": null,
+       "price": "60.00"
+      },
+      {
+       "name": "2 Whole Cheesesteaks, Fries & 2 Liter Soda",
+       "name_es": "2 Cheesesteaks Enteros, Papas Fritas y Refresco 2 Litros",
+       "description": null,
+       "description_es": null,
+       "price": "47.00"
+      },
+      {
+       "name": "Half Cheesesteak, French Fries & Can Soda",
+       "name_es": "Medio Cheesesteak, Papas Fritas y Refresco en Lata",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "Chicken Wrap with French Fries & Soda",
+       "name_es": "Wrap de Pollo con Papas Fritas y Refresco",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "Cheeseburger with French Fries & Soda",
+       "name_es": "Hamburguesa con Queso, Papas Fritas y Refresco",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "Crispy Chicken Sandwich, French Fries & Soda",
+       "name_es": "Sándwich de Pollo Crujiente, Papas Fritas y Refresco",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "Fish Sandwich, French Fries & Soda",
+       "name_es": "Sándwich de Pescado, Papas Fritas y Refresco",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "Crispy Chicken Bacon Sandwich, Fries & Soda",
+       "name_es": "Sándwich de Pollo Crujiente con Tocino, Papas Fritas y Refresco",
+       "description": null,
+       "description_es": null,
+       "price": "14.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza",
+   "name_es": "Pizza",
+   "note": "Slice — $3.50. Round pizza toppings: +$3 (Med) / +$4 (Lg) / +$6 (X-Lg) each.",
+   "note_es": "Rebanada — $3.50. Ingredientes para pizza redonda: +$3 (Med) / +$4 (Gde) / +$6 (X-Gde) cada uno.",
+   "groups": [
+    {
+     "name": "Round Pizza",
+     "name_es": "Pizza Redonda",
+     "price_columns": [
+      "Med",
+      "Lg",
+      "X-Lg"
+     ],
+     "items": [
+      {
+       "name": "Plain",
+       "name_es": "Sencilla",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "15.00",
+        "17.00",
+        "19.00"
+       ]
+      },
+      {
+       "name": "Chicken Pizza",
+       "name_es": "Pizza de Pollo",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "21.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "BBQ Chicken Pizza",
+       "name_es": "Pizza de Pollo BBQ",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "21.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Buffalo Pizza",
+       "name_es": "Pizza Buffalo",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "21.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Philly Pizza",
+       "name_es": "Pizza Philly",
+       "description": "Onions, green peppers, mushrooms",
+       "description_es": "Cebolla, pimiento verde, champiñones",
+       "price": [
+        "20.00",
+        "24.00",
+        "30.00"
+       ]
+      },
+      {
+       "name": "Chicken Parm Pizza",
+       "name_es": "Pizza de Pollo a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "24.00",
+        "28.00"
+       ]
+      },
+      {
+       "name": "White Pizza",
+       "name_es": "Pizza Blanca",
+       "description": "Tomatoes, broccoli",
+       "description_es": "Tomate, brócoli",
+       "price": [
+        "18.00",
+        "24.00",
+        "28.00"
+       ]
+      },
+      {
+       "name": "Spinach Pizza",
+       "name_es": "Pizza de Espinaca",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "21.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Meat Lovers Pizza",
+       "name_es": "Pizza Meat Lovers",
+       "description": "Pepperoni, sausage, ground beef, ham",
+       "description_es": "Pepperoni, salchicha, carne molida, jamón",
+       "price": [
+        "24.00",
+        "30.00",
+        "37.00"
+       ]
+      },
+      {
+       "name": "Veggie Pizza",
+       "name_es": "Pizza Vegetariana",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "20.00",
+        "24.00",
+        "30.00"
+       ]
+      },
+      {
+       "name": "Hawaiian Pizza",
+       "name_es": "Pizza Hawaiana",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "21.00",
+        "24.00",
+        "28.00"
+       ]
+      },
+      {
+       "name": "Oaxaqueña Pizza",
+       "name_es": "Pizza Oaxaqueña",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "22.00",
+        "27.00",
+        "34.00"
+       ]
+      },
+      {
+       "name": "Supreme",
+       "name_es": "Suprema",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "22.00",
+        "27.00",
+        "34.00"
+       ]
+      },
+      {
+       "name": "Pizza Ranchero",
+       "name_es": "Pizza Ranchero",
+       "description": "Steak, fried onions, mozzarella cheese & jalapeños",
+       "description_es": "Bistec, cebolla frita, queso mozzarella y jalapeños",
+       "price": [
+        "22.00",
+        "27.00",
+        "34.00"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Sicilian",
+     "name_es": "Siciliana",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Sicilian Pizza",
+       "name_es": "Pizza Siciliana",
+       "description": "One size",
+       "description_es": "Tamaño único",
+       "price": "25.00"
+      }
+     ]
+    },
+    {
+     "name": "Calzones & Stromboli",
+     "name_es": "Calzones y Stromboli",
+     "price_columns": [
+      "Reg",
+      "Lg"
+     ],
+     "items": [
+      {
+       "name": "Calzone",
+       "name_es": "Calzone",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "16.00",
+        "20.00"
+       ]
+      },
+      {
+       "name": "Spinach Calzone",
+       "name_es": "Calzone de Espinaca",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "22.00"
+       ]
+      },
+      {
+       "name": "Broccoli Calzone",
+       "name_es": "Calzone de Brócoli",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "22.00"
+       ]
+      },
+      {
+       "name": "Vegetable Stromboli",
+       "name_es": "Stromboli de Vegetales",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "20.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Steak Stromboli",
+       "name_es": "Stromboli de Bistec",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "19.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Sausage, Pepperoni & Mozzarella Stromboli",
+       "name_es": "Stromboli de Salchicha, Pepperoni y Mozzarella",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "20.00",
+        "24.00"
+       ]
+      },
+      {
+       "name": "Meat Lovers Stromboli",
+       "name_es": "Stromboli Meat Lovers",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "21.00",
+        "26.00"
+       ]
+      },
+      {
+       "name": "Grilled Chicken Stromboli",
+       "name_es": "Stromboli de Pollo a la Parrilla",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "18.00",
+        "22.00"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "subs",
+   "name": "Subs, Cheesesteaks & Wraps",
+   "name_es": "Subs, Cheesesteaks y Wraps",
+   "note": "Priced as posted in-house.",
+   "note_es": "Precios según lo publicado en el local.",
+   "groups": [
+    {
+     "name": "Hot Subs or Wraps",
+     "name_es": "Subs o Wraps Calientes",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Steak",
+       "name_es": "Bistec",
+       "description": null,
+       "description_es": null,
+       "price": "10.00"
+      },
+      {
+       "name": "Cheesesteak",
+       "name_es": "Cheesesteak",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Mushroom Cheesesteak",
+       "name_es": "Cheesesteak con Champiñones",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Pepperoni Cheesesteak",
+       "name_es": "Cheesesteak con Pepperoni",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Green Pepper Cheesesteak",
+       "name_es": "Cheesesteak con Pimiento Verde",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Pizza Steak",
+       "name_es": "Pizza Steak",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Mushroom Pizza Steak",
+       "name_es": "Pizza Steak con Champiñones",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Green Pepper Pizza Steak",
+       "name_es": "Pizza Steak con Pimiento Verde",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Chicken Cheesesteak",
+       "name_es": "Cheesesteak de Pollo",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Meatball Parmigiana",
+       "name_es": "Albóndigas a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Sausage Parmigiana",
+       "name_es": "Salchicha a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Veal Parmigiana",
+       "name_es": "Ternera a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Chicken Parmigiana",
+       "name_es": "Pollo a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Vegetarian",
+       "name_es": "Vegetariano",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Grilled Turkey & Cheese",
+       "name_es": "Pavo a la Parrilla con Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Hamburger Sub",
+       "name_es": "Sub de Hamburguesa",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Cheeseburger Sub",
+       "name_es": "Sub de Hamburguesa con Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Chicken Steak",
+       "name_es": "Bistec de Pollo",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Buffalo Chicken Cheesesteak",
+       "name_es": "Cheesesteak de Pollo Buffalo",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Flounder",
+       "name_es": "Lenguado",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      }
+     ]
+    },
+    {
+     "name": "Cold Subs or Wraps",
+     "name_es": "Subs o Wraps Fríos",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Italian",
+       "name_es": "Italiano",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Ham & Cheese",
+       "name_es": "Jamón y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Provolone",
+       "name_es": "Provolone",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Turkey & Cheese",
+       "name_es": "Pavo y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Tuna & Cheese",
+       "name_es": "Atún y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      },
+      {
+       "name": "Salami & Cheese",
+       "name_es": "Salami y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "11.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burgers",
+   "name": "Burgers & Fingers",
+   "name_es": "Hamburguesas y Dedos de Pollo",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Burgers",
+     "name_es": "Hamburguesas",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Hamburger",
+       "name_es": "Hamburguesa",
+       "description": null,
+       "description_es": null,
+       "price": "7.50"
+      },
+      {
+       "name": "Cheeseburger",
+       "name_es": "Hamburguesa con Queso",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "Mushroom Cheeseburger",
+       "name_es": "Hamburguesa con Queso y Champiñones",
+       "description": null,
+       "description_es": null,
+       "price": "8.50"
+      },
+      {
+       "name": "Pizza Burger",
+       "name_es": "Hamburguesa Pizza",
+       "description": null,
+       "description_es": null,
+       "price": "8.50"
+      },
+      {
+       "name": "Bacon & Cheese Burger",
+       "name_es": "Hamburguesa con Tocino y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "9.50"
+      }
+     ]
+    },
+    {
+     "name": "Chicken Fingers",
+     "name_es": "Dedos de Pollo",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Chicken Fingers (6 pcs)",
+       "name_es": "Dedos de Pollo (6 pzs)",
+       "description": "Served with french fries",
+       "description_es": "Servido con papas fritas",
+       "price": "15.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasta",
+   "name": "Pasta & Entrees",
+   "name_es": "Pasta y Platos Fuertes",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Pasta Dinners",
+     "name_es": "Cenas de Pasta",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Tomato Sauce",
+       "name_es": "Salsa de Tomate",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "Oil & Garlic",
+       "name_es": "Aceite y Ajo",
+       "description": null,
+       "description_es": null,
+       "price": "13.50"
+      },
+      {
+       "name": "Mushroom Sauce",
+       "name_es": "Salsa de Champiñones",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Meatballs",
+       "name_es": "Albóndigas",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "White or Red Clam Sauce",
+       "name_es": "Salsa de Almejas Blanca o Roja",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Clams with Shrimp",
+       "name_es": "Almejas con Camarones",
+       "description": null,
+       "description_es": null,
+       "price": "23.00"
+      }
+     ]
+    },
+    {
+     "name": "Entrees",
+     "name_es": "Platos Fuertes",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Veal Parmigiana or Chicken Parmigiana",
+       "name_es": "Ternera o Pollo a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "Shrimp Parmigiana",
+       "name_es": "Camarones a la Parmesana",
+       "description": null,
+       "description_es": null,
+       "price": "19.00"
+      },
+      {
+       "name": "Shrimp Scampi",
+       "name_es": "Camarones Scampi",
+       "description": null,
+       "description_es": null,
+       "price": "20.00"
+      },
+      {
+       "name": "Mussels Marinara",
+       "name_es": "Mejillones a la Marinera",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Stuffed Shells or Ravioli",
+       "name_es": "Conchas Rellenas o Ravioles",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "Manicotti or Lasagna",
+       "name_es": "Manicotti o Lasaña",
+       "description": null,
+       "description_es": null,
+       "price": "16.00"
+      },
+      {
+       "name": "Chicken Alfredo Sauce",
+       "name_es": "Pollo en Salsa Alfredo",
+       "description": null,
+       "description_es": null,
+       "price": "20.00"
+      },
+      {
+       "name": "Chicken Alfredo Sauce with Broccoli",
+       "name_es": "Pollo en Salsa Alfredo con Brócoli",
+       "description": null,
+       "description_es": null,
+       "price": "22.00"
+      },
+      {
+       "name": "Chicken Marsala",
+       "name_es": "Pollo Marsala",
+       "description": null,
+       "description_es": null,
+       "price": "20.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tacos",
+   "name": "Tacos & Spanish",
+   "name_es": "Tacos y Comida Latina",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Tacos",
+     "name_es": "Tacos",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Pollo",
+       "name_es": null,
+       "description": "Chicken",
+       "description_es": "",
+       "price": "15.00"
+      },
+      {
+       "name": "Res",
+       "name_es": null,
+       "description": "Beef",
+       "description_es": "",
+       "price": "15.00"
+      },
+      {
+       "name": "Tacos Chorizo",
+       "name_es": "Tacos de Chorizo",
+       "description": "Mexican sausage",
+       "description_es": "Salchicha mexicana",
+       "price": "15.00"
+      },
+      {
+       "name": "Carne Enchilada",
+       "name_es": null,
+       "description": "Marinated meat",
+       "description_es": "Carne marinada",
+       "price": "18.00"
+      },
+      {
+       "name": "Carnitas",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Tacos Al Pastor",
+       "name_es": "Tacos al Pastor",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Tacos Lengua",
+       "name_es": "Tacos de Lengua",
+       "description": null,
+       "description_es": null,
+       "price": "22.00"
+      }
+     ]
+    },
+    {
+     "name": "Spanish Food",
+     "name_es": "Comida Latina",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Chuleta Arroz y Frijoles",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "17.00"
+      },
+      {
+       "name": "Bistek Arroz y Frijoles",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Bistek a la Mexicana",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Bistek Ranchero",
+       "name_es": null,
+       "description": "Con cebolla frita y jalapeño",
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Chicken Breast",
+       "name_es": "Pechuga de Pollo",
+       "description": "Over rice / beans",
+       "description_es": "Con arroz / frijoles",
+       "price": "18.00"
+      },
+      {
+       "name": "Nachos",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Nachos Mixtos",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "20.00"
+      },
+      {
+       "name": "Chicken or Steak Quesadilla",
+       "name_es": "Quesadilla de Pollo o Bistec",
+       "description": null,
+       "description_es": null,
+       "price": "14.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "name": "Apps, Wings & Snacks",
+   "name_es": "Entradas, Alitas y Bocadillos",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Appetizers",
+     "name_es": "Entradas",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Chicken Wings (6 pcs)",
+       "name_es": "Alitas de Pollo (6 pzs)",
+       "description": null,
+       "description_es": null,
+       "price": "7.00"
+      },
+      {
+       "name": "Steak Fries",
+       "name_es": "Papas Steak Fries",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "6.00",
+        "8.50"
+       ]
+      },
+      {
+       "name": "Onion Rings",
+       "name_es": "Aros de Cebolla",
+       "description": null,
+       "description_es": null,
+       "price": "7.00"
+      },
+      {
+       "name": "Fried Mozzarella",
+       "name_es": "Mozzarella Frita",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "Cheese Fries",
+       "name_es": "Papas con Queso",
+       "description": null,
+       "description_es": null,
+       "price": [
+        "8.00",
+        "9.50"
+       ]
+      },
+      {
+       "name": "Garlic Bread",
+       "name_es": "Pan de Ajo",
+       "description": null,
+       "description_es": null,
+       "price": "4.00"
+      },
+      {
+       "name": "Chicken Nuggets with Fries (10 pcs)",
+       "name_es": "Nuggets de Pollo con Papas Fritas (10 pzs)",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      }
+     ]
+    },
+    {
+     "name": "Chicken Wing Platter",
+     "name_es": "Plato de Alitas",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "6 pcs",
+       "name_es": "6 pzs",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "12 pcs",
+       "name_es": "12 pzs",
+       "description": null,
+       "description_es": null,
+       "price": "19.00"
+      },
+      {
+       "name": "15 pcs",
+       "name_es": "15 pzs",
+       "description": null,
+       "description_es": null,
+       "price": "22.00"
+      },
+      {
+       "name": "20 pcs",
+       "name_es": "20 pzs",
+       "description": null,
+       "description_es": null,
+       "price": "32.00"
+      }
+     ]
+    },
+    {
+     "name": "Snacks",
+     "name_es": "Bocadillos",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Shrimp in a Basket",
+       "name_es": "Canasta de Camarones",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Fried Flounder with Fries",
+       "name_es": "Lenguado Frito con Papas Fritas",
+       "description": null,
+       "description_es": null,
+       "price": "18.00"
+      },
+      {
+       "name": "Fried Flounder & Shrimp",
+       "name_es": "Lenguado Frito y Camarones",
+       "description": null,
+       "description_es": null,
+       "price": "25.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salads",
+   "name": "Clubs & Salads",
+   "name_es": "Sándwiches Club y Ensaladas",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Club Sandwiches",
+     "name_es": "Sándwiches Club",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Tuna Club Sandwich",
+       "name_es": "Club de Atún",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Ham Club Sandwich",
+       "name_es": "Club de Jamón",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Turkey Club Sandwich",
+       "name_es": "Club de Pavo",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Grilled Chicken Sandwich",
+       "name_es": "Sándwich de Pollo a la Parrilla",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "BLT",
+       "name_es": null,
+       "description": "Bacon, lettuce & tomato",
+       "description_es": "Tocino, lechuga y tomate",
+       "price": "12.00"
+      }
+     ]
+    },
+    {
+     "name": "Salads",
+     "name_es": "Ensaladas",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Mixed Salad",
+       "name_es": "Ensalada Mixta",
+       "description": null,
+       "description_es": null,
+       "price": "10.00"
+      },
+      {
+       "name": "Antipasto",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Chef's Salad",
+       "name_es": "Ensalada del Chef",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Tuna Salad",
+       "name_es": "Ensalada de Atún",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Chicken Caesar Salad",
+       "name_es": "Ensalada César con Pollo",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      },
+      {
+       "name": "Mixed Salad & Crispy Chicken",
+       "name_es": "Ensalada Mixta con Pollo Crujiente",
+       "description": null,
+       "description_es": null,
+       "price": "15.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breakfast",
+   "name": "Breakfast",
+   "name_es": "Desayuno",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Griddle",
+     "name_es": "Plancha",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Pancake",
+       "name_es": "Panqueque",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "Pancake & Two Eggs",
+       "name_es": "Panqueque y Dos Huevos",
+       "description": "Any style",
+       "description_es": "Al gusto",
+       "price": "10.00"
+      },
+      {
+       "name": "French Toast",
+       "name_es": "Pan Francés",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "French Toast & Two Eggs",
+       "name_es": "Pan Francés y Dos Huevos",
+       "description": null,
+       "description_es": null,
+       "price": "10.00"
+      }
+     ]
+    },
+    {
+     "name": "Omelettes",
+     "name_es": "Omelettes",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Cheese",
+       "name_es": "Queso",
+       "description": null,
+       "description_es": null,
+       "price": "12.00"
+      },
+      {
+       "name": "Ham & Cheese",
+       "name_es": "Jamón y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "13.00"
+      },
+      {
+       "name": "Vegetable",
+       "name_es": "Vegetales",
+       "description": null,
+       "description_es": null,
+       "price": "14.00"
+      },
+      {
+       "name": "Western",
+       "name_es": null,
+       "description": "Ham, peppers & onion",
+       "description_es": "Jamón, pimiento y cebolla",
+       "price": "14.00"
+      }
+     ]
+    },
+    {
+     "name": "Breakfast Sandwiches",
+     "name_es": "Sándwiches de Desayuno",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Ham, Egg & Cheese",
+       "name_es": "Jamón, Huevo y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "Cheese and Egg",
+       "name_es": "Queso y Huevo",
+       "description": null,
+       "description_es": null,
+       "price": "7.50"
+      },
+      {
+       "name": "Bacon and Egg",
+       "name_es": "Tocino y Huevo",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      },
+      {
+       "name": "Sausage, Egg & Cheese",
+       "name_es": "Salchicha, Huevo y Queso",
+       "description": null,
+       "description_es": null,
+       "price": "8.00"
+      }
+     ]
+    },
+    {
+     "name": "Eggs",
+     "name_es": "Huevos",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Scramble Egg",
+       "name_es": "Huevos Revueltos",
+       "description": "Home fries, bread",
+       "description_es": "Papas, pan",
+       "price": "10.00"
+      },
+      {
+       "name": "Scramble Egg",
+       "name_es": "Huevos Revueltos",
+       "description": "Cheese, home fries",
+       "description_es": "Queso, papas",
+       "price": "11.00"
+      },
+      {
+       "name": "Scramble Egg",
+       "name_es": "Huevos Revueltos",
+       "description": "Ham, sausage, bacon",
+       "description_es": "Jamón, salchicha, tocino",
+       "price": "13.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extras",
+   "name": "Sides, Drinks & Dessert",
+   "name_es": "Acompañantes, Bebidas y Postres",
+   "note": null,
+   "note_es": null,
+   "groups": [
+    {
+     "name": "Side Order",
+     "name_es": "Acompañantes",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Sausage",
+       "name_es": "Salchicha",
+       "description": null,
+       "description_es": null,
+       "price": "4.00"
+      },
+      {
+       "name": "Ham",
+       "name_es": "Jamón",
+       "description": null,
+       "description_es": null,
+       "price": "4.00"
+      },
+      {
+       "name": "Bacon",
+       "name_es": "Tocino",
+       "description": null,
+       "description_es": null,
+       "price": "4.00"
+      },
+      {
+       "name": "Turkey Bacon",
+       "name_es": "Tocino de Pavo",
+       "description": null,
+       "description_es": null,
+       "price": "4.00"
+      },
+      {
+       "name": "Home Fries",
+       "name_es": "Papas Caseras",
+       "description": null,
+       "description_es": null,
+       "price": "6.00"
+      },
+      {
+       "name": "Bread (2)",
+       "name_es": "Pan (2)",
+       "description": "Rye, wheat or white",
+       "description_es": "Centeno, integral o blanco",
+       "price": "2.40"
+      }
+     ]
+    },
+    {
+     "name": "Beverages",
+     "name_es": "Bebidas",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "2-Liter Soda",
+       "name_es": "Refresco 2 Litros",
+       "description": null,
+       "description_es": null,
+       "price": "4.75"
+      },
+      {
+       "name": "Snapple",
+       "name_es": null,
+       "description": null,
+       "description_es": null,
+       "price": "3.25"
+      },
+      {
+       "name": "Cans",
+       "name_es": "Lata",
+       "description": "Coke product",
+       "description_es": "Producto Coca-Cola",
+       "price": "1.85"
+      }
+     ]
+    },
+    {
+     "name": "Desserts",
+     "name_es": "Postres",
+     "price_columns": null,
+     "items": [
+      {
+       "name": "Cheesecake",
+       "name_es": "Pastel de Queso",
+       "description": null,
+       "description_es": null,
+       "price": "4.25"
+      },
+      {
+       "name": "Chocolate Cheesecake",
+       "name_es": "Pastel de Queso con Chocolate",
+       "description": null,
+       "description_es": null,
+       "price": "4.25"
+      },
+      {
+       "name": "Carrot Cake",
+       "name_es": "Pastel de Zanahoria",
+       "description": null,
+       "description_es": null,
+       "price": "4.25"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
